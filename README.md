@@ -1,6 +1,6 @@
 # COUNTY-DMA-
 
-##Market Structure & Strategic Segmentation of U.S. Media Markets
+Market Structure & Strategic Segmentation of U.S. Media Markets
 
 Analysis of the DMA–FIPS county mapping dataset reveals that television audience size in the United States is highly concentrated, following a clear Power Law distribution. A small number of counties—primarily those belonging to the largest metro areas—command a disproportionate share of national TV households.
 
@@ -14,18 +14,18 @@ Num_States (cross-state complexity)
 
 This segmentation uncovered four distinct market types, each with different advertising economics, operational burdens, and strategic opportunities. The finding supports a differentiated media strategy that prioritizes high-value metros while optimizing cost and mitigating regulatory risk in multi-state regions.
 
-#Data Description and Methods
+Data Description and Methods
 Component | Description
 
 Data Source | DMA_FIPS_County_Mapping.csv (U.S. Census FIPS + Nielsen DMA definitions)
 Key Metric | CNTYTVHH (County_TV_Households) — proxy for advertising reach and market value
 Methods | Cleaning, aggregation by DMA, derivation of market-level metrics, exploratory distribution analysis, and K-Means clustering
 
-#Why County_TV_Households?
+Why County_TV_Households?
 
 County_TV_Households is a direct indicator of potential audience reach, making it one of the most important variables in U.S. media planning, especially for linear TV and multi-platform campaigns.
 
-##Exploratory Findings
+Exploratory Findings
 1. Audience Concentration — A Power Law Structure
 
 The distribution of County_TV_Households per county shows severe positive skewness, matching a Power Law.
@@ -41,7 +41,7 @@ A “whale-first” strategy—prioritizing the top counties—maximizes ROI in 
 
 2. Geographic Sprawl vs. Population Density
 
-A scatterplot of Market Size (Total_Households) vs. County_Count reveals two fundamentally different market structures.
+A scatterplot of Market Size (Total_TV_Households) vs. Num_Counties reveals two fundamentally different market structures.
 
 High-Density Giants
 
@@ -69,7 +69,7 @@ Advanced Analysis: DMA Market Segmentation (K-Means Clustering)
 
 Clustering DMAs on market size, county sprawl, and multi-state complexity identified four strategic segments, each representing a different market opportunity.
 
-##Cluster Summary
+Cluster Summary
 1. Giant Metros (Cluster A)
 
 Characteristics
@@ -121,7 +121,7 @@ Strategic Focus:
 Low-cost saturation.
 Radio, billboards, and community media outperform digital or high-CPM TV here.
 
-##Conclusion
+Conclusion
 
 This analysis demonstrates that U.S. media markets are structurally diverse, not simply “large vs. small.”
 Audience size, geographic sprawl, and multi-state complexity combine to form four distinct DMA profiles, each requiring a tailored media strategy to maximize ROI.
